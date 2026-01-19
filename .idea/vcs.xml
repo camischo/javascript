@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="$PROJECT_DIR$/Angular/mi-app" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/React/guess-number/guess-number" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/React/mi-app" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/React/una-pagina/mi-app" vcs="Git" />
+  </component>
+</project>

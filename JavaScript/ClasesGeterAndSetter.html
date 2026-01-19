@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Clases getter and setter</title>
+</head>
+<body>
+<script>
+    class Deportista{
+        constructor(nombre, edad, altura, peso){
+            this.nombre = nombre;
+            this.edad = edad;
+            this.altura = altura;
+            this.peso = peso;
+        }
+    }
+
+    class Futbolista extends Deportista{
+        constructor(nombre, edad, altura, peso, posicion, goles){
+            super(nombre, edad, altura, peso);
+            this._posicion = posicion;
+            this._goles = goles;
+        }
+
+        set posicion(posicion){
+            this._posicion = posicion;
+        }
+
+        get posicion(){
+            return this._posicion;
+        }
+
+        set goles(goles){
+            this._goles = goles;
+        }
+
+        get goles(){
+            return this._goles;
+        }
+
+    }
+
+    let cristianRonaldo = new Futbolista("Cristiano Ronaldo", 30, 1.80, 80, "Delantero", 10);
+
+    cristianRonaldo.posicion = "Medio campista";
+    cristianRonaldo.goles = 100;
+
+    alert(cristianRonaldo.posicion);
+    alert(cristianRonaldo.goles);
+    alert(cristianRonaldo.nombre);
+    alert(cristianRonaldo.peso);
+
+
+
+</script>
+
+</body>
+</html>

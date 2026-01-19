@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<head>
+    
+</head>
+<body>
+    <p>ingresa el nombre</p>
+    <input  type="text" id="NombreUsuario">
+    <button onclick="mostarNombre()">ingresar</button>
+    <h1 id="salida">no se tu nombre</h1>
+
+    <script>
+        function mostarNombre(){
+            let elementoNombre = document.getElementById("NombreUsuario");
+            let elementoSalida = document.getElementById("salida");
+            
+            elementoSalida.textContent = "tu nombre es "+ elementoNombre.value;
+        }
+    </script>
+</body>
+
+</html>

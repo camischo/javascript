@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="resources/empleados.css">
+    <script src="resources/empleados.js"></script>
+    <meta charset="UTF-8">
+    <title>Empleados</title>
+</head>
+<body>
+<div align="center">
+    <table>
+        <tbody>
+        <tr>
+            <th><label for="id_Legajo">Legajo:</label></th>
+            <th><input type="text" id="id_Legajo"></th>
+        </tr>
+        <tr>
+            <th><label for="id_Nombre">Nombre:</label></th>
+            <th><input type="text" id="id_Nombre"></th>
+        </tr>
+        <tr>
+            <th><label for="id_Apellido">Apellido:</label></th>
+            <th><input type="text" id="id_Apellido"></th>
+        </tr>
+        <tr>
+            <th><label for="id_F_Nacimiento">Fecha nacimiento:</label></th>
+            <th><input type="date" id="id_F_Nacimiento"></th>
+        </tr>
+        <tr>
+            <th><label for="id_Cargo">Cargo:</label></th>
+            <th><input type="text" id="id_Cargo"></th>
+        </tr>
+        </tbody>
+        <tfoot>
+        <tr>
+            <th colspan="2">
+                <button onclick="registrarEmpleado();">Registrar</button>
+            </th>
+        </tr>
+        <tr>
+            <th colspan="2">
+                <button onclick="searchEmployed();">Consultar</button>
+            </th>
+        </tr>
+        </tfoot>
+    </table>
+    <div id="Results"></div>
+</div>
+</body>
+</html>

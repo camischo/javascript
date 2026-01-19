@@ -1,0 +1,121 @@
+<html>
+
+<head>
+    <title>Object</title>
+</head>
+
+<body>
+    <script>
+
+        //definir objeto perro
+        let perro = {
+            nombre: "Tommy",
+            raza: "Chanda",
+            edad: 12,
+            ladrar() {
+                console.log("gau gau gua");
+            },
+
+            saludar() {
+                console.log("hola mi nombre es: " + this.nombre);
+            }
+        }
+
+        //Modificar atributo e invocar metodo del objeto perro
+        perro.edad = 11;
+        perro.ladrar();
+
+        //modificar desde un metodo
+        function perroCumpleUnAnho() {
+            perro.edad = perro.edad + 1;
+            console.log(perro.edad);
+        }
+
+        //Agregar un nuevo atributo al objeto perro
+        perro["colorOjos"] = "Cafe";
+
+        //definir objeto perro2
+        let perro2 = {
+            nombre: "Onyx",
+            raza: "Chanda Lis",
+            edad: 10,
+            ladrar() {
+                console.log("guau guau guau");
+            },
+
+            saludar() {
+                console.log("hola mi nombre es: " + this.nombre);
+            }
+        }
+
+
+        //Manejo de contructor, por lo general empieza en mayuscula
+        function Gato() {
+            this.patas = 4;
+            this.nombre = "Niña";
+            this.raza = "Minina";
+            this.mauya = function () {
+                console.log("miau miau miau ....");
+            }
+        }
+
+        //instancia de gato
+        let mini = new Gato();
+        let moly = new Gato();
+        let nini = new Gato();
+        let tani = new Gato();
+
+        mini.patas = 3;
+        mini.nombre = "nose"
+        mini.mauya();
+
+        moly.nombre = "moly";
+        moly.patas = 4;
+        moly.raza = "NanoTr";
+
+        nini.nombre = "Nini";
+        nini.patas = 2;
+        nini.raza = "Chandiz";
+
+        tani.nombre = "Tani";
+        tani.patas = 15;
+        tani.raza = "Gatuna";
+        tani.mauya = function () { alert("Maiu"); }
+
+        //constructores con modificacion de sus atributos por parametros
+        function Empleado(nombre, apellido, edad, cargo) {
+            this.nombre = nombre;
+            this.apellido = apellido;
+            this.edad = edad;
+            this.cargo = cargo;
+            this.presentarse = function () {
+                console.log(`mi nombre es ${nombre} ${apellido}, soy ${cargo} y tengo ${edad}.`); 
+            }
+        }
+
+        let empleado1 = new Empleado("Carlos", "Perez", 33, "Gerente de marketink");
+        let empleado2 = new Empleado("Christian", "Schotlaender", 38, "Automatizador");
+
+        //otras formas de crear objetos
+        let auto = new Object();
+        
+        auto.marca = "Renault";
+        auto["categoria"] = "Cedan";
+        auto.modelo = 2016;
+        auto.mostrar = function(){
+            alert(`mi carro es un ${auto.marca } - ${auto.categoria} del año ${auto.modelo}`);
+        };
+
+        let moto = new Object({marca:"Suzuki", categoria: "Enduro", modelo: 2025});
+
+        //uso de for in, en los objetos para ver las propiedades
+        for(let propiedad in auto){
+            console.log(
+                propiedad + ": " + auto[propiedad]
+            );
+        }
+
+    </script>
+</body>
+
+</html>

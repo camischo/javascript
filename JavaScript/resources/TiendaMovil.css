@@ -1,0 +1,32 @@
+table {
+    align-content: center;
+    border: 1px solid black;
+    border-collapse: separate;
+    margin: auto;
+}
+
+thead {
+    border-bottom: 2px solid rgb(160 160 160);
+    text-align: center;
+    background-color: #2c5e77;
+    color: #fff;
+}
+
+tbody {
+    background-color: #e4f0f5;
+}
+
+button {
+    background-color: #2c5e77;
+    border: none;
+    color: white;
+    padding: 15px 18px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 12px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 5px;
+
+}

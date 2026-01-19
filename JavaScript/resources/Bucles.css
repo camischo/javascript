@@ -1,0 +1,16 @@
+div {
+    background-color: beige;
+    border-style: solid; 
+    border-color: brown;
+    border: 1;
+}
+
+p{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+h1 {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: blue;
+    text-shadow: 2px 2px 5px blueviolet;
+}

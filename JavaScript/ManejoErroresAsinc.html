@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Manejo erroes asinc</title>
+</head>
+<body>
+
+<script>
+
+    //CALLBACKS
+    /****
+     function sumaNumeros(a, b, callback) {
+     setTimeout(function () {
+     if (typeof a != 'number' || typeof b != 'number') {
+     return callback(new Error('Algun argumento no es numerico.'));
+     }
+     callback(null, a + b);
+     }, 1000);
+     }
+
+     sumaNumeros("a" , 2, function (error, resultado) {
+     if(error){
+     console.error(error);
+     }
+     else{
+     console.log(resultado);
+     }
+     });
+
+     sumaNumeros(2 , 2, function (error, resultado) {
+     if(error){
+     console.error(error);
+     }
+     else{
+     console.log(resultado);
+     }
+     });
+
+     ***/
+
+    //PROMESAS
+    /***
+     function sumaNumeros(a, b) {
+     return new Promise(function (resolve, reject) {
+     setTimeout(function () {
+     if (typeof a != 'number' || typeof b != 'number') {
+     reject(new Error('Algun argumento no es numerico.'));
+     } else {
+     resolve(a + b);
+     }
+     }, 1000);
+     });
+
+     }
+
+     sumaNumeros(1 , 2)
+     .then(function (resultado) {
+     console.log(resultado);
+     })
+     .catch(function (error) {
+     console.error(error);
+     });
+     sumaNumeros("1a" , 2)
+     .then(function (resultado) {
+     console.log(resultado);
+     })
+     .catch(function (error) {
+     console.error(error);
+     });
+     **/
+
+
+    //ASINC AWAY
+    async function sumaNumeros(a, b) {
+        if (typeof a != 'number' || typeof b != 'number') {
+            throw new Error('Algun argumento no es numerico.');
+        } else {
+            return a + b;
+        }
+    }
+
+    async function manejarErrores(num1, num2){
+        try {
+            let resultado = await sumaNumeros(num1,num2);
+            console.log(resultado);
+        }catch (error) {
+            console.error(error);
+        }
+    }
+
+    manejarErrores(2, 2);
+
+
+</script>
+
+</body>
+</html>

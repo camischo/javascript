@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Personas json</title>
+</head>
+<body>
+<div id="nombre"></div>
+
+<script>
+    // Se obtiene el json usuando xmlHttpRequest
+
+    let datosJson;
+    let xmlHttpRequest = new XMLHttpRequest();
+    xmlHttpRequest.open('GET', "resources/Persona.json", true);
+    xmlHttpRequest.responseType = 'json';
+    xmlHttpRequest.onload = function () {
+        if (xmlHttpRequest.status === 200) {
+            datosJson = xmlHttpRequest.response;
+            let elementName = document.getElementById('nombre');
+            elementName.textContent = datosJson.nombre;
+        }
+    }
+    xmlHttpRequest.send();
+
+</script>
+
+</body>
+</html>

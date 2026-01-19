@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+
+<head>
+
+</head>
+
+<body onload="getFecha()">
+    <h1 id="FechaActual"></h1>
+    <h1 id="horaActual"></h1>
+    <script>
+        let elementoFechaActual = document.getElementById("FechaActual");
+        let elementoHoraActual = document.getElementById("horaActual");
+        let fechaActual = new Date();
+        
+        function getFecha() {
+            let dia = String(fechaActual.getDay()).padStart(2, "0");
+            let mes = String(fechaActual.getMonth()).padStart(2, "0");
+            let anho = String(fechaActual.getFullYear());
+
+            elementoFechaActual.textContent = dia + "/" + mes + "/" +anho;
+            setInterval(getHora, 1000);
+        }
+
+        function getHora(){
+            fechaActual = new Date();
+            let hora = String(fechaActual.getHours()).padStart(2,"0");    
+            let minuto = String(fechaActual.getMinutes()).padStart(2,"0");
+            let segundos = String(fechaActual.getSeconds()).padStart(2,"0");
+
+            elementoHoraActual.textContent =  hora + ":" + minuto+ ":" + segundos;
+        }
+    </script>
+</body>
+
+</html>

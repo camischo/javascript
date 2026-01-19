@@ -1,0 +1,30 @@
+h1{
+    font-family: 'Courier New', Courier, monospace;
+    color: red;
+}
+h2{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif, Courier, monospace;
+    color: #785;
+}
+h3{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: rgb(200, 150, 20);
+    border: 12px;
+    border-style: solid;
+    border-color: #785;
+    padding: 3%;
+    width: 200px;
+    margin: 10px;
+}
+h4{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+h5{
+    font-style: oblique;
+}
+p{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: blue;
+    border: 1px;
+    border-style:solid ;
+}

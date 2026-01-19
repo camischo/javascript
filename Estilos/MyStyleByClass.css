@@ -1,0 +1,87 @@
+/* por clase */
+
+.normal{
+    font-family: 'Courier New', Courier, monospace;
+    color: red;
+}
+.extra{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif, Courier, monospace;
+    color: #785;
+}
+.distinguida{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: rgb(200, 150, 20);
+    border: 12px;
+    border-style: solid;
+    border-color: #785;
+    padding: 3%;
+    width: 200px;
+    margin: 10px;
+}
+.baja{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+.oblicuo{
+    font-style: oblique;
+}
+.parrafo{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: blue;
+    border: 1px;
+    border-style:solid ;
+}
+.calculo{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: blueviolet;
+    color: aliceblue;
+}
+.resultado{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background-color: #785;
+    color: aliceblue;
+}
+
+/* aplicado a una propertie tipo id */
+
+#ByPropertie{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: red;
+    color: beige;
+}
+
+/* aplicado a un elemento con un atributo especifico */
+
+a[href*=".edu"]{
+    background-color: gold;
+}
+
+/* desencadena una accion */
+p:hover{
+    color: red;
+    background-color: aqua;
+}
+.normal::first-line{
+    color: goldenrod;
+    background-color: blue;
+}
+/* descendiente */
+
+div p{
+    color: #000;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: cadetblue;
+}
+
+/* hijos directos */
+
+ol > li {
+    color: brown;
+    background-color: bisque;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* hermanos adjacentes */
+h1 + h3 {
+    color: red;
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+
+<head>
+
+</head>
+
+<body>
+    <p>ingrese el tiempo que desea esperar en segundos:</p><br>
+    <input type="number" id="tiempo"><br>
+    
+    <button onclick="comenzarTiempo()">Alarma</button>
+    
+    <h1 style="color: red;" id="estado">Apagado</h1>
+    
+    <audio id="audioAlarma">
+        <source src="resources/alarma.mp3" type="audio/mpeg">
+    </audio>
+
+    <script>
+        let elementoSegundos = document.getElementById("tiempo");
+        let elementoEstado = document.getElementById("estado");
+        let elementoSonido = document.getElementById("audioAlarma");
+
+        function comenzarTiempo() {
+
+            elementoEstado.textContent = "Encendido";
+            elementoEstado.setAttribute("style", "color: green");
+            //elementoEstado.style.color = "green";  //tambien se puede cambiar de color asi 
+            setTimeout(tiempoCumplido, 1000 * elementoSegundos.value);
+        }
+
+        function tiempoCumplido() {
+            elementoEstado.textContent = "Se ha cumplido el tiempo";
+            elementoEstado.setAttribute("style", "color: red")
+            elementoSonido.play();
+            //elementoEstado.style.color = "red";  //tambien se puede cambiar de color asi 
+
+            //alert("se cumplio el tiempo");
+
+        }
+    </script>
+</body>
+
+</html>

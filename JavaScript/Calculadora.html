@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+
+<head>
+    <title>Calculadora</title>
+    <link rel="stylesheet" href="resources/calculadorastilos.css">
+    <script src="resources/calculadora.js"></script>
+</head>
+
+<body>
+    <table>
+        <thead>
+            <tr>
+                <th colspan="2">Calculadora</th>
+            </tr>
+            <tr>
+                <th>Numero 1</th>
+                <th>Numero 2</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><input type="number" id="numero1" value="0"></td>
+                <td><input type="number" id="numero2" value="0"></td>
+            </tr>
+
+            <tr>
+                <td><button onclick="sumar()">+</button></td>
+                <td><button onclick="restar()">-</button></td>
+            </tr>
+            <tr>
+                <td><button onclick="dividir()">/</button></td>
+                <td><button onclick="multiplicar()">*</button></td>
+            </tr>
+            <tr>
+                <td colspan="2"><button onclick="raizCuadrada()">Raiz cuadrada</button></td>
+            </tr>
+            <tr>
+                <td colspan="2"><button onclick="potenciar()">Potenciar</button></td>
+            </tr>
+            <tr>
+                <td colspan="2"><button onclick="random()">Random</button></td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td>Resultado</td>
+                <td>
+                    <h1 id="resultado">0</h1>
+                    </h1>
+                </td>
+            </tr>
+            <tr>
+                <td><button onclick="round()">Round</button></h1>
+                </td>
+                <td><button onclick="valorAbsoluto()">Valor absoluto</button></td>
+            </tr>
+            <tr>
+                <td><button onclick="piso()">Floor</button></td>
+                <td><button onclick="techo()">Ceil</button></h1>
+                </td>
+            </tr>
+        </tfoot>
+    </table>
+</body>
+</html>

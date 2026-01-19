@@ -1,0 +1,59 @@
+<html>
+
+<head>
+    <title>Boletin de Notas</title>
+    <script src="resources/BoletinNotas.js"></script>
+</head>
+
+<body>
+    <table style="border: 1px; border-style: solid;">
+        <thead>
+            <tr>
+                <th>Item</th>
+                <th>Calificacion</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Trabajo en clase:</td>
+                <td><input id="trabajoEnClase" type="number"></td>
+            </tr>
+            <tr>
+                <td>Tareas:</td>
+                <td><input id="tareas" type="number"></td>
+            </tr>
+            <tr>
+                <td>Quiz:</td>
+                <td><input id="quiz" type="number"></td>
+            </tr>
+            <tr>
+                <td>Evaluaciones:</td>
+                <td><input id="evaluaciones" type="number"></td>
+            </tr>
+            <tr>
+                <td>EvaluacionFinal:</td>
+                <td><input id="evaluacionFinal" type="number"></td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="2" style="text-align: center;"><button onclick="registrarNotas()">registrarNotas</button></td>
+            </tr>
+        </tfoot>
+    </table>
+    <br>
+    <table style="border: 1px; border-style: solid;">
+        <tr>
+            <td><button onclick="mostrarNotas()">Mostrar Notas</button></td>
+            <td><button onclick="promedio()">Promedio</button></td>
+            <td><button onclick="notaMayor()">Nota mayor</button></td>
+            <td><button onclick="aplazos()">Aplazos</button></td>
+        </tr>
+    </table>
+    <ul id="mostrarResultadosLista"></ul>
+    <h1 id="mostrarPromedio"></h1>
+    <h1 id="mostrarNotaMayor"></h1>
+    <h1 id="hayAplazo"></h1>
+</body>
+
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Tienda Movil</title>
+    <script src="resources/TiendaMovil.js"></script>
+    <link rel="stylesheet" href="resources/TiendaMovil.css">
+</head>
+<body onload="pintarTablaInicial()">
+<div>
+    <table>
+        <thead>
+        <tr>
+            <th>Eliminar</th>
+            <th>Id</th>
+            <th>Marca</th>
+            <th>Modelo</th>
+            <th>Color</th>
+            <th>Almacenamiento</th>
+            <th>Procesador</th>
+        </tr>
+        </thead>
+        <tbody id="tablaInicial">
+        </tbody>
+    </table>
+</div>
+<div>
+    <label for="idParaConsultar">Ingrese el id para consultar por id:</label>
+    <input type="number" id="idParaConsultar">
+    <button onclick="traerFormularioById()">Consultar</button>
+</div>
+<div>
+    <table style="display: compact" id="tablaActualizar">
+        <thead>
+        <tr>
+            <th colspan="2">Actualizar Equipo</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+            <td>Id</td>
+            <td><p id="id"></td>
+        </tr>
+        <tr>
+            <td>Marca</td>
+            <th><input id="marca" type="text"></th>
+        </tr>
+        <tr>
+            <td>Modelo</td>
+            <th><input id="modelo" type="text"></th>
+        </tr>
+        <tr>
+            <td>Color</td>
+            <th><input id="color" type="text"></th>
+        </tr>
+        <tr>
+            <td>Almacenamiento</td>
+            <th><input id="almacenamiento" type="text"></th>
+        </tr>
+        <tr>
+            <td>Procesador</td>
+            <th><input id="procesador" type="text"></th>
+        </tr>
+        <tr>
+            <th colspan="2">
+                <button onclick="actualizarEquipoById()">Actualizar</button>
+            </th>
+        </tr>
+        </tbody>
+
+    </table>
+</div>
+<div>
+    <table style="display: compact">
+        <thead>
+        <tr>
+            <th colspan="2">Crear Equipo</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+            <td>Marca</td>
+            <th><input id="marcaCreate" type="text"></th>
+        </tr>
+        <tr>
+            <td>Modelo</td>
+            <th><input id="modeloCreate" type="text"></th>
+        </tr>
+        <tr>
+            <td>Color</td>
+            <th><input id="colorCreate" type="text"></th>
+        </tr>
+        <tr>
+            <td>Almacenamiento</td>
+            <th><input id="almacenamientoCreate" type="text"></th>
+        </tr>
+        <tr>
+            <td>Procesador</td>
+            <th><input id="procesadorCreate" type="text"></th>
+        </tr>
+        <tr>
+            <th colspan="2">
+                <button onclick="agregarEquipo()">Crear</button>
+            </th>
+        </tr>
+        </tbody>
+
+    </table>
+</div>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+
+<head>
+    <title>Math</title>
+</head>
+
+<body>
+    <div style="border: 1px; border-style: solid;">
+        <p>calcular potencia:</p>
+        <input type="number" id="base">
+        <p>elevado a:</p>
+        <input type="number" id="exponente"><br>
+        <button onclick="potenciar()">Calcular</button>
+
+        <p>es igual a:</p><h1 id="Resultado"></h1>
+    </div>
+    <div style="border: 1px; border-style: solid;">
+        <p>calcular raiz cuadrada:</p>
+        <input type="number" id="numero">
+        <button onclick="raizCuadrada()">Calcular</button>
+
+        <p>es igual a:</p><h1 id="ResultadoRaiz"></h1>
+    </div>
+
+
+    <script>
+        function potenciar() {
+            let base = document.getElementById("base").value;
+            let exponente = document.getElementById("exponente").value;
+            let elementoResultado = document.getElementById("Resultado");
+            elementoResultado.textContent = calculaPotencia(base, exponente);
+        }
+
+        function calculaPotencia(base, exponente) {
+            var numberBase = Number(base);
+            var numberExponente = Number(exponente)
+            return Math.pow(base, exponente);
+        }
+
+        function raizCuadrada(){
+            let numero = document.getElementById("numero").value;
+            let resultado = document.getElementById("ResultadoRaiz");
+
+            resultado.textContent=calcularRaizCuadrada(numero);
+        }
+
+
+        function calcularRaizCuadrada(numero){
+            var result = Number(numero);
+            return Math.sqrt(result);
+        }
+    </script>
+</body>
+
+</html>

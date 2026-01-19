@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Personas json fetch</title>
+</head>
+<body>
+<div id="nombre"></div>
+
+<script>
+    // Se obtiene el json usuando fetch
+
+    let datosJson;
+
+    fetch("resources/Persona.json")
+        .then(response => response.json())
+        .then((salida) => {
+            datosJson = salida;
+            let elementoNombre = document.getElementById("nombre");
+            elementoNombre.textContent = salida.nombre;
+        })
+        .catch(function (exception) {
+            alert(exception);
+        })
+</script>
+
+</body>
+</html>

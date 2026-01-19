@@ -1,0 +1,22 @@
+table tbody tr th {
+    background-color: honeydew;
+    text-align: left;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif, Tahoma, Geneva, Verdana, sans-serif;
+}
+table tfoot tr th {
+    background-color: darkgrey;
+}
+table {
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+
+button {
+    background-color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif, Tahoma, Geneva, Verdana, sans-serif;
+    color: gray;
+    border: 1px;
+    border-color: chocolate;
+    border-style: ridge;
+    border-radius: 10%;
+}

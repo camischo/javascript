@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<head>
+    <title>primer script</title>
+</head>
+<body>
+    <button onclick="goToAlert()">Alerta</button>
+
+    <br><br><br>
+
+    ingresa tu nombre: 
+    <input type="text" id="nombreUsuario">
+    <button onclick="saludar()">saludar</button>
+
+
+    <script>
+        
+        function goToAlert(){
+            alert("esto es una alerta");
+        }
+
+        function saludar(){
+            alert("saludo a:"+document.getElementById("nombreUsuario").value)
+        }
+
+    </script>
+</body>
+</html>

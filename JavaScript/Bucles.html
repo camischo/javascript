@@ -1,0 +1,54 @@
+<html>
+
+<head>
+    <title>Bucles</title>
+    <script src="resources/Bucles.js"></script>
+    <link rel="stylesheet" href="resources/Bucles.css">
+</head>
+
+<body>
+    <div >
+        <h1>uso for</h1>
+        
+        <p>Indica cuantas veces quieres que se repita</p>
+        <input type="number" id="cantidad">
+        <p>Indica que mensaje quieres repetir</p>
+        <input type="text" id="mensaje">
+        <button onclick="usoFor()">Repetir</button>
+        <p id="resultado">...</p>
+    </div>
+    <div>
+        <h1>usar do while</h1>
+        <p>Ingresa la tabla</p>
+        <input type="text" value="0" id="tabla">
+        <button onclick="generar()">Generar tabla de multiplicar</button>
+        <lu id="result"></lu>
+    </div>
+    <div>
+        <h1>uso while</h1>
+        <p>generar la serie fibonaci, escribe hasta que numero deseas escribirla</p>
+        <input  type="number" id="hasta" value="0">
+        <button onclick="serie()">generar</button>
+        <h1 id="resultadoFinal"></h1>
+    </div>
+    <div>
+        <h1>uso for of</h1>
+        <p> dado el arreglo ['Maria', 'Pedro' , 'Caro', 'Tomy']</p>
+        <button onclick="iterar()">iterar en la lista</button>
+
+        <ol id="listaIterable">
+
+        </ol>
+    </div>
+    <div>
+        <h1>Uso de etiquetas para break un loop especifico</h1>
+        <p>dado el siguiente array [ [1,2,3] ,[4,5,6] , [7,8,9] ,[10] ]</p>
+        <p>indique un numero para cortar los dos loops</p>
+        <input type="number" id="cortar">
+        <button onclick="breakWithEtiqueta()">ejecutar</button>
+        <h3 id="resultados"></h3>
+    </div>
+    
+</body>
+
+</html>

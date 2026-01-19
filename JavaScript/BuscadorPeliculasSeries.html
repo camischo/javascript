@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Buscador de peliculas y series</title>
+</head>
+<body>
+<label for="tipo">Seleccione tipo</label>
+<select id="tipo">
+    <option style="color: gray">--Seleccion una opción--</option>
+    <option value="Pelicula">Pelicula</option>
+    <option value="Serie">Serie</option>
+</select>
+<br>
+<label for="buscador">Ingrese el nombre de la pelicula o serie:</label>
+<input type="text" id="buscador">
+<p style="color: red" id="caracterNoValido"></p>
+<br>
+<button id="buscar" style="display: none">Buscar</button>
+<lu id="lista"></lu>
+</body>
+<script src="resources/BuscadorPeliculasSeries.js"></script>
+</html>

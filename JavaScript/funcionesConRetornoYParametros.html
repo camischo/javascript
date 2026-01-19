@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+
+<head>
+    <title>funciones con retorno</title>
+</head>
+
+<body>
+
+    numero 1:<input id="numero1" type="number"><br>
+    numero 2:<input id="numero2" type="number"><br>
+    <button onclick="mostarResultado()">sumar</button>
+
+    <h1 id="resultado">Resultado </h1>
+    <script>
+
+        function mostarResultado(){
+            let numero1  = document.getElementById("numero1").value;
+            let numero2  = document.getElementById("numero1").value;
+
+            let resultado = sumar(numero1,numero2);
+
+            document.getElementById("resultado").textContent = resultado;
+        }
+
+
+        function sumar(numero1, numero2) {
+            let resultado = +numero1 + +numero2;
+            return resultado;
+        }
+
+        
+    </script>
+</body>
+
+</html>

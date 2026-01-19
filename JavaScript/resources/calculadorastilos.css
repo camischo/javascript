@@ -1,0 +1,32 @@
+thead {
+    border-bottom: 2px solid rgb(160 160 160);
+    text-align: center;
+    background-color: #2c5e77;
+    color: #fff;
+  }
+  
+  tbody {
+    background-color: #e4f0f5;
+  }
+
+  table{
+    margin: auto;
+  }
+
+  td {
+    text-align: center;
+  }
+
+  tfoot {
+    background-color: gray;
+    color: white;
+  }
+
+  tfoot h1{
+    color: red;
+    background-color: beige;
+  }
+
+  td input{
+    text-align: right;
+  }

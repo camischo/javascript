@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+
+<head>
+    <title>Questionario</title>
+</head>
+
+<body onload="iniciar()">
+
+    <p>tienes 30 segundos para contestar tu encuesta </p> 
+    <h1 id="tiempoRestante">30</h1><br>
+    <p>¿cual es tu color favorito?</p>
+    <input id="pregunta_1" type="text">
+
+    <p>¿cual es tu animal favorito?</p>
+    <input id="pregunta_2" type="text">
+
+    <p>¿cual es tu comida favorito?</p>
+    <input id="pregunta_3" type="text">
+
+    <p>¿cual es tu pais favorito?</p>
+    <input id="pregunta_4" type="text">
+
+    <p>¿cual es tu fruta favorito?</p>
+    <input id="pregunta_5" type="text">
+    <br><br><br>
+
+    <button onclick="enviarRespuestas()">Enviar</button>
+    <br><br>
+    <button onclick="reset()">Volver a intentar</button>
+
+    <audio id="GameOverSound"> <source src="resources/gameover.mp3" type="audio/mpeg"></audio>
+    
+
+    <script>
+        let tiempo = 30;
+        let intervalo;
+        let timeout;
+        let elementoTiempoRestante = document.getElementById("tiempoRestante");
+
+        function iniciar() {
+            timeout = setTimeout(finalizoTiempo, tiempo * 1000);
+            intervalo = setInterval(iniciarCron, 1000);
+        }
+
+        function iniciarCron() {
+            tiempo = tiempo - 1;
+            elementoTiempoRestante.textContent = tiempo;
+        }
+
+        function finalizoTiempo() {
+            clearInterval(intervalo);
+            clearTimeout(timeout);
+            elementoTiempoRestante.textContent = 0;
+
+            document.getElementById("GameOverSound").play();
+
+            alert("GAME OVER: Termino tu tiempo");
+            
+            
+        }
+
+
+
+        function enviarRespuestas() {
+            clearInterval(intervalo);
+            clearTimeout(timeout);
+
+            let fecha = new Date();
+            fecha = fecha.toLocaleDateString("es-Es");
+
+            let respuesta1 = document.getElementById("pregunta_1").value;
+            let respuesta2 = document.getElementById("pregunta_2").value;
+            let respuesta3 = document.getElementById("pregunta_3").value;
+            let respuesta4 = document.getElementById("pregunta_4").value;
+            let respuesta5 = document.getElementById("pregunta_5").value;
+
+            let mensaje = " Finalizaste " + fecha + "\n"
+                +" 1. "+ respuesta1 + "\n"+
+                +" 2. "+ respuesta2 + "\n"+
+                +" 3. "+ respuesta3 + "\n"+
+                +" 4. "+ respuesta4 + "\n"+
+                +" 5. "+ respuesta5;
+
+            alert(mensaje);
+
+        }
+
+        function reset() {
+            location.reload();
+        }
+
+    </script>
+</body>
+
+</html>

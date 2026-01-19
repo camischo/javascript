@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Prototypes</title>
+</head>
+<body>
+<script>
+    let dog = {
+        name: "Tommy",
+        age: 12,
+        birthday: "2021-01-01",
+    }
+
+    //dog2 is a prototype of dog
+    let dog2 = Object.create(dog);
+
+    //object prototype
+    function Book(title, author, pages) {
+        this.title = title;
+        this.author = author;
+        this.pages = pages;
+    }
+
+    //Book prototype
+    let bookHobbit = new Book("The Hobbit", "Christian", 354);
+    let bookMoveDeek = new Book("Move deek", "Carolina", 400);
+
+    //Cadena de prototipos Object->Book->[bookHobbit->bookMoveDeek]
+
+    function Empleado(nombre, antiguedad, sueldo){
+        this.nombre = nombre ;
+        this.antiguedad = antiguedad;
+        this.sueldo = sueldo;
+    }
+    let empleado1 = new Empleado("Maria", 12, 1200);
+    let empleado2 = new empleado1.constructor("Pedro", 15, 600);
+    console.log(empleado2);
+
+    //modificando prototipos
+    function Libro (titulo, autor, paginas){
+        this.titulo = titulo;
+        this.autor = autor;
+        this.paginas = paginas;
+    }
+
+
+
+    //se crea el metodo, modificando el prototipo
+    Libro.prototype.abrirLibro = function(){
+        alert("Libro abierto: "+ this.titulo);
+
+    }
+
+    let libro = new Libro("El señor de los anillos", "Carolina", 400);
+    let libro2 = new Libro("pocahontas", "Crhis", 100);
+    libro.abrirLibro();
+    libro2.abrirLibro();
+
+
+</script>
+</body>
+</html>

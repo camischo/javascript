@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+
+<head>
+    <title>variables y constantes</title>
+</head>
+
+<body>
+
+
+    ingresa tu nombre:
+    <input type="text" id="nombreUsuario">
+    <button onclick="saludara()">saludar</button>
+
+
+    <script>
+
+        
+
+
+        function saludara() {
+            // la diferencia entre variable y constante es que la variable "let" varia, y la constante no se puede cambiar siempre mantiene su valor
+
+            const numero = 1;
+            let nombre = document.getElementById("nombreUsuario").value;
+
+
+            alert("saludo a:" + nombre + " eres el numero " + 1)
+        }
+
+    </script>
+</body>
+
+</html>

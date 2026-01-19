@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Asincrona y sincrona con callback</title>
+</head>
+<body>
+
+<script>
+
+    function avanzarEnLaFila(callback) {
+        setTimeout(function () {
+            console.log("Tu turno ha llegado");
+            callback();
+        }, 5000);
+    }
+
+    function meAvizaPorfa() {
+        console.log("Te presentas a tu turno");
+    }
+
+    console.log("llega al banco.");
+    avanzarEnLaFila(meAvizaPorfa);
+    console.log("voy a tomar un tinto.");
+
+
+</script>
+
+</body>
+</html>

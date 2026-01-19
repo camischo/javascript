@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Promesas</title>
+</head>
+<body>
+<script>
+
+    //Jugar con esta variable cambiando de true a false para ver el comportamiento de la promesa.
+    let simularError = false;
+
+    let miPromesa = new Promise(function (resolve, reject) {
+        setTimeout(function () {
+                if (simularError) {
+                    reject("fallo la promesa: miPromesa");
+                } else {
+                    resolve('Se cumplio la promesa');
+                }
+            }, 5000
+        );
+    });
+
+    let miOtraPromesa = new Promise(function (resolve, reject) {
+        setTimeout(function () {
+            if (simularError) {
+                reject("fallo la promesa: miOtraPromesa ");
+            } else {
+                let arreglo = new Array();
+                arreglo.push("Christian");
+                arreglo.push("Carolina");
+                arreglo.push("Ihan");
+                resolve(arreglo)
+            }
+        }, 7000);
+    })
+
+    miPromesa.then(function (respuesta) {
+        console.log(respuesta);
+    }).catch(
+        function (error) {
+            console.log(error);
+        }
+    );
+
+    miOtraPromesa.then(function (respuesta) {
+      console.log(respuesta);
+    }).catch(
+        function (error) {
+            console.log(error);
+        }
+    );
+
+    //otra forma de llamar las promesas
+    Promise.all([miPromesa, miOtraPromesa]).then(function (respuesta) {
+        console.log('Primise.all '+ respuesta);
+    }).catch(
+        function (error) {
+            console.log(error);
+        }
+    );
+
+    console.log("esperando la promesa.....");
+</script>
+
+</body>
+</html>

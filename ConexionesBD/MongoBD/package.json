@@ -1,0 +1,16 @@
+{
+  "name": "mongobd",
+  "version": "1.0.0",
+  "description": "- SE DEBE INSTALAR MOGO DB, CREAR UNA CONEXION EN LA APLCACIÓN DE MONGO\r - SE DEBEN CREAR LOS ARRAYS U OBJETOS EN MONGO",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1",
+    "mongodb": "^7.0.0"
+  }
+}

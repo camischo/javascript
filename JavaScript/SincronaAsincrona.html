@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Asincrona y Sincrona</title>
+</head>
+<body>
+
+<script>
+    //Sincrona -> se ejecuta uno a uno cada linea de codigo, no se ejecuta la siguiente hast ano terminar la actual
+    console.log("Inicio Sincrona");
+
+    for (let indice = 0; indice < 10; indice++) {
+        console.log("Sincronia 1 =>" + indice);
+    }
+
+    for (let indice2 = 0; indice2 < 10; indice2++) {
+        console.log("Sincronia 2 =>" + indice2);
+    }
+
+    console.log("fin Sincrona");
+
+    //Asincrona -> dependiendo de la funcion asincrona se puede ejecutar en cualquier momento
+
+    console.log("Inicio Asincrona");
+
+    setTimeout(function () {
+        for (let indice = 0; indice < 200; indice++) {
+            console.log("Asincrona 1 =>" + indice);
+        }
+    }, 0);
+
+
+    for (let indice2 = 0; indice2 < 200; indice2++) {
+        console.log("Asincrona 2 =>" + indice2);
+    }
+
+    console.log("fin Asincrona");
+
+
+</script>
+
+</body>
+
+</html>

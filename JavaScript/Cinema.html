@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<head>
+    <title>Cinema</title>
+    <script src="resources/Cinema.js"></script>
+    <link rel="stylesheet" href="resources/Cinema.css">
+</head>
+<body>
+    <p>Ingresa tu edad:</p>
+    <input type="number" id="edad" min="0" max="100">
+    <p>Selecciona genero de la pelicula:</p>
+    <select id="genero">
+        <option>Drama</option>
+        <option>Comedia</option>
+        <option>Terror</option>
+        <option>Anime</option>
+        <option>Familiar</option>
+    </select>
+    <br><br>
+    <button onclick="recomendarPelicula()">Recomendarme Pelicula</button>
+    <br><br>
+    <h1 id="pelicula"></h1>
+</body>
+</html>

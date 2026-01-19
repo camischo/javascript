@@ -1,0 +1,13 @@
+{
+  "nombre": "Pedro toledo",
+  "edad": 22,
+  "esEstudiante": false,
+  "direccion": {
+    "calle": "Avenida Siempre viva 123,",
+    "ciudad": "Sprinfield"
+  },
+  "telefonos": [
+    "555-555-5555",
+    "222-222-2222"
+  ]
+}

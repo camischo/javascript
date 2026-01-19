@@ -1,0 +1,19 @@
+h1{
+    color: green;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: normal;
+    text-shadow: 0 1px white;
+}
+
+.logo img{
+    height: 180px;
+    width: 180px;
+    border-radius: 50%;
+}
+
+.espera img{
+    height:  30px;
+    width: 30px;
+    border-radius: 50%;
+    visibility: hidden;
+}
